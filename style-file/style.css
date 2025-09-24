@@ -1,0 +1,60 @@
+html, body {
+  height:59em;   /* make body stretch full height */
+  margin: 0;      /* remove default browser margin */
+}
+
+body {
+  background-color: #fffcf2;
+  border:10px solid #ccc5b9;
+}
+main{
+  display: flex;
+  width: 65em;
+  height: 30em;
+  margin-left:20em ;
+
+}
+.head-1{
+  font-family: Noto Serif;
+  font-weight: 900;
+  font-size: 60px;
+  margin-left: 15px;
+}
+.head-2{
+  width: 10em;
+  font-family: Noto Serif;
+   margin-left: 25px;
+  
+}
+p{
+  font-family: "DM Serif Text";
+  font-weight: 400;
+  font-size: 17px;
+}
+.P1{
+  margin-left: 10px;
+}
+li{
+    font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+footer{
+  
+  width: 40em;
+  height: 20em;
+  margin-left: 20em;
+}
+dl{
+  margin-left: 5px;
+}
+dt{
+  font-family: "DM Serif Text", serif;
+  font-size: normal;
+  font-weight: 100;
+}
+dd{
+  font-family: "DM Serif Text", serif;
+}
+ 
+
